@@ -64,7 +64,7 @@ El token es como una llave para que la plantilla hable con tu Instagram. **Es se
 
 ## Paso 4. Descargar la plantilla y poner el token
 
-1. Copia esta carpeta (`plantilla-creador`) a tu ordenador, por ejemplo en `Documentos`.
+1. Descarga la plantilla: en la página de GitHub del repositorio, pulsa el botón verde **Code → Download ZIP**, descomprímelo y deja la carpeta `plantilla-creador` en tu ordenador, por ejemplo en `Documentos`.
 2. Dentro de la carpeta, haz una copia de **`.env.example`** y llámala **`.env`** (sin nada más). En Windows, si no ves los archivos que empiezan por punto, en el Explorador: **Vista → Mostrar → Elementos ocultos**.
 3. Abre `.env` con el Bloc de notas y cambia:
    - `IG_ACCESS_TOKEN=` → pega el token largo del paso 3;
