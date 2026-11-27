@@ -1,0 +1,77 @@
+{
+  "_ayuda": "Copia este archivo como config.json y cambia todo lo que está en MAYÚSCULAS. Los campos que empiezan por _ son solo explicaciones.",
+
+  "creador": {
+    "nombre": "TU_NOMBRE",
+    "usuario_instagram": "TU_USUARIO_SIN_ARROBA",
+    "idioma": "español de España",
+    "_idioma": "Por ejemplo: español de España, español de México, portugués de Brasil…",
+    "nicho": "DESCRIBE_TU_NICHO_EN_UNA_FRASE",
+    "_nicho": "Por ejemplo: cocina rápida para estudiantes, entrenamiento en casa, finanzas personales…",
+    "publico": "A_QUIEN_LE_HABLAS",
+    "tono": "COMO_HABLAS",
+    "_tono": "Por ejemplo: cercano, de tú, frases cortas, con humor, sin palabras técnicas…"
+  },
+
+  "temas": [
+    "TEMA_1_QUE_MAS_TE_INTERESA",
+    "TEMA_2",
+    "TEMA_3"
+  ],
+
+  "temas_prohibidos": [
+    "COSAS_DE_LAS_QUE_NUNCA_QUIERES_HABLAR"
+  ],
+
+  "palabras_prohibidas": [
+    "PALABRAS_QUE_NO_QUIERES_EN_TUS_TEXTOS"
+  ],
+
+  "cuentas_similares": [
+    "CUENTA_PARECIDA_1",
+    "CUENTA_PARECIDA_2",
+    "CUENTA_PARECIDA_3"
+  ],
+  "_cuentas_similares": "Usuarios de Instagram de tu nicho, sin @. Tienen que ser cuentas profesionales (de empresa o de creador): las personales no se pueden consultar con la API oficial. Entre 5 y 30.",
+
+  "fuentes_publicas_extra": [
+    "https://www.youtube.com/results?search_query=TU_NICHO+shorts",
+    "https://www.tiktok.com/tag/TU_HASHTAG"
+  ],
+  "_fuentes_publicas_extra": "Páginas públicas que el vigía puede leer sin iniciar sesión. Opcional.",
+
+  "vigia": {
+    "max_cuentas_por_ronda": 20,
+    "publicaciones_por_cuenta": 25,
+    "dias_atras": 30,
+    "veces_su_mediana_para_ser_viral": 3
+  },
+
+  "guiones": {
+    "por_dia": 2,
+    "duracion_segundos": "15-30",
+    "llamada_a_la_accion": "TU_LLAMADA_A_LA_ACCION",
+    "_llamada_a_la_accion": "Por ejemplo: «Sígueme para más» o «Guárdalo para luego». Si prometes algo con «comenta X», tienes que tener configurada la respuesta automática antes de publicar.",
+    "entrega": "carpeta",
+    "_entrega": "carpeta = se quedan en la carpeta guiones/ · google_drive = además se suben a tu Google Drive (necesita el conector de Google Drive en Claude).",
+    "google_drive_carpeta_id": "",
+    "_google_drive_carpeta_id": "Solo si entrega = google_drive: el código que aparece al final de la dirección de la carpeta de Drive."
+  },
+
+  "reels_prueba": {
+    "activado": false,
+    "_activado": "Pon true cuando hayas probado la conexión con «python herramientas/ig.py comprobar».",
+    "modo_prueba": "MANUAL",
+    "_modo_prueba": "MANUAL = reel de prueba que solo ven los que no te siguen y lo pasas tú a normal si funciona · SS_PERFORMANCE = Instagram lo pasa a normal solo si funciona · NO = reel normal.",
+    "horas_publicacion": ["14:00", "18:00"],
+    "zona_horaria": "+01:00",
+    "_zona_horaria": "Tu diferencia con la hora universal. España en invierno +01:00 y en verano +02:00; México -06:00; Argentina -03:00.",
+    "max_por_dia": 3,
+    "margen_retraso_minutos": 120,
+    "_margen_retraso_minutos": "Si el ordenador estaba apagado y la hora ya pasó hace más de esto, no se publica: se marca como caducada."
+  },
+
+  "vigilante": {
+    "avisar_token_dias": 50
+  }
+}

@@ -1,0 +1,29 @@
+# Secretos y datos personales: nunca se suben a ningún sitio
+.env
+.env.*
+!.env.example
+config.json
+
+# Lo que generan las tareas (es tuyo, no de la plantilla)
+datos/*
+!datos/.gitkeep
+guiones/*
+!guiones/.gitkeep
+reels/*
+!reels/entrada/
+reels/entrada/*
+!reels/entrada/.gitkeep
+cola/*
+!cola/.gitkeep
+procedimientos/APRENDIZAJES.md
+
+# Vídeos y temporales
+*.mp4
+*.mov
+*.m4a
+*.wav
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+AVISOS.md
